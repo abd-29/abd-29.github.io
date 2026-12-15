@@ -1,0 +1,229 @@
+.brand>span:last-child {
+  border-left:1px solid #aeb9ce;
+  padding-left:24px
+}
+.about .logo span:last-child {
+  border:0;
+  padding:0;
+  display:inline
+}
+main.about {
+  display:block;
+  max-width:1180px;
+  margin:auto;
+  padding:45px 5% 70px;
+  min-height:80vh
+}
+.about .page-title {
+  font-size:clamp(40px,5vw,58px);
+  letter-spacing:-2px;
+  margin:0 0 12px
+}
+.about .lead {
+  font-size:18px;
+  line-height:1.7;
+  max-width:790px;
+  color:#53617b
+}
+.about .eyebrow {
+  font-size:11px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:#0754ef;
+  font-weight:700
+}
+.about .introbox {
+  padding:30px 34px;
+  border:1px solid #dce1ed;
+  border-radius:22px;
+  background:#ffffffa8;
+  margin:28px 0 40px;
+  display:grid;
+  grid-template-columns:1fr 200px;
+  gap:32px;
+  align-items:center
+}
+.about .introbox h2 {
+  font-size:28px;
+  margin:10px 0
+}
+.about .introbox p {
+  line-height:1.75;
+  margin:0;
+  color:#53617b
+}
+.about .focus {
+  border-left:1px solid #cbd6ed;
+  padding-left:24px;
+  line-height:1.6
+}
+.about .focus strong {
+  display:block;
+  font-size:19px;
+  margin:8px 0
+}
+.about .layout {
+  display:grid;
+  grid-template-columns:1.55fr 1fr;
+  gap:42px;
+  align-items:start
+}
+.about .section-title {
+  font-size:25px;
+  letter-spacing:-.7px;
+  margin:0 0 24px
+}
+.about .timeline {
+  border-left:1px solid #aabce6;
+  margin-left:12px;
+  padding-left:27px
+}
+.about .entry {
+  position:relative;
+  background:#fff;
+  border:1px solid #dce1ed;
+  border-radius:18px;
+  padding:22px;
+  margin-bottom:20px;
+  box-shadow:0 4px 16px #263e6909
+}
+.about .entry:before {
+  content:"";
+  position:absolute;
+  left:-34px;
+  top:29px;
+  width:11px;
+  height:11px;
+  border:3px solid #eef2ff;
+  background:#0754ef;
+  border-radius:50%
+}
+.about .entry-head {
+  display:flex;
+  gap:14px;
+  align-items:center
+}
+.about .logo-slot {
+  width:56px;
+  height:56px;
+  flex-shrink:0;
+  border:1px dashed #b8c5db;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  color:#8492a8;
+  font-size:10px;
+  background:#f4f6fb
+}
+.about .date {
+  font-size:12px;
+  color:#3158a7;
+  font-weight:600
+}
+.about .entry h3 {
+  margin:5px 0;
+  font-size:20px
+}
+.about .role {
+  font-weight:600;
+  font-size:14px
+}
+.about .entry p, .about .entry li {
+  font-size:14px;
+  line-height:1.65;
+  color:#53617b
+}
+.about .entry ul {
+  padding-left:18px;
+  margin:14px 0
+}
+.about .tags {
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px
+}
+.about .tags span {
+  font-size:11px;
+  border:1px solid #aeb9ce44;
+  background:#8198c00d;
+  border-radius:6px;
+  padding:6px 9px
+}
+.about .panel {
+  background:#ffffffb8;
+  border:1px solid #dce1ed;
+  border-radius:18px;
+  padding:22px;
+  margin-bottom:20px
+}
+.about .panel h3 {
+  font-size:16px;
+  margin:0 0 12px
+}
+.about .panel p {
+  font-size:14px;
+  line-height:1.6;
+  color:#53617b;
+  margin:8px 0
+}
+.about .edu {
+  display:flex;
+  gap:12px;
+  align-items:center
+}
+.about .edu+.edu {
+  border-top:1px solid #aeb9ce44;
+  padding-top:16px;
+  margin-top:16px
+}
+.about .edu strong {
+  font-size:14px
+}
+.about .skills h3:not(:first-child) {
+  margin-top:22px
+}
+.dark .about .entry, .dark .about .panel, .dark .about .introbox {
+  background:#26334d;
+  border-color:#41516d
+}
+.dark .about .lead, .dark .about .entry p, .dark .about .entry li, .dark .about .panel p, .dark .about .introbox p {
+  color:#c0cce3
+}
+.dark .about .date, .dark .about .eyebrow {
+  color:#9bbaff
+}
+.dark .about .logo-slot {
+  background:#202c49
+}
+.dark .about nav a.active {
+  color:#9bbaff
+}
+footer {
+  text-align:center;
+  padding:24px;
+  font-size:12px;
+  opacity:.65
+}
+.about .notice {
+  min-height:0
+}
+@media (max-width:850px) {
+.about .layout {
+  grid-template-columns:1fr;
+  gap:25px
+}
+.about .introbox {
+  grid-template-columns:1fr
+}
+.about .focus {
+  border-left:0;
+  border-top:1px solid #cbd6ed;
+  padding:18px 0 0
+}
+.brand>span:last-child {
+  display:none
+}
+}.about .logo-slot .placeholder {
+  font-size: 9px;
+   padding: 2px;
+}
