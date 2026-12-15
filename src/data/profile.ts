@@ -1,5 +1,5 @@
 export const profile = {
-  name: "Abdoulaye Wade TOURE",
+  name: "Abdoulaye Wade Touré",
   github: "https://github.com/abd-29",
   linkedin: "",
   email: "",
