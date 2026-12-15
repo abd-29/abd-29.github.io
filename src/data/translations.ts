@@ -10,7 +10,7 @@ export const french: Record<string, string> = {
   "A journey through mathematics, data and software engineering.": "Un parcours entre mathématiques, données et ingénierie logicielle.",
   "A little about me": "Quelques mots sur moi",
   "Building reliable solutions with data.": "Construire des solutions fiables grâce aux données.",
-  "I'm Abdoulaye Wade Touré, a Data Science master's student and GNSS algorithms apprentice. My background in applied mathematics and statistics shapes how I approach data engineering, software development and intelligent applications.": "Je suis Abdoulaye Wade Touré, étudiant en master Science des données et apprenti en algorithmes GNSS. Mon parcours en mathématiques appliquées et en statistiques guide mon approche de l’ingénierie des données, du développement logiciel et des applications intelligentes.",
+  "I'm Abdoulaye Wade TOURE, a Data Science master's student and GNSS algorithms apprentice. My background in applied mathematics and statistics shapes how I approach data engineering, software development and intelligent applications.": "Je suis Abdoulaye Wade Touré, étudiant en master Science des données et apprenti en algorithmes GNSS. Mon parcours en mathématiques appliquées et en statistiques guide mon approche de l’ingénierie des données, du développement logiciel et des applications intelligentes.",
   "My focus": "Mon orientation",
   "Data Engineering": "Ingénierie des données",
   "Data pipelines · Cloud · Software architecture": "Pipelines de données · Cloud · Architecture logicielle",

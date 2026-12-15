@@ -8,7 +8,7 @@ import "./detail.css";
 import "./contact.css";
 
 export const metadata: Metadata = {
-  title: { default: "Abdoulaye Wade Touré | Data Engineer", template: "%s | AWT" },
+  title: { default: "Abdoulaye Wade TOURE | Data Engineer", template: "%s | AWT" },
   description: "Data engineering, mathematics and software engineering portfolio.",
 };
 

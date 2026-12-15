@@ -1,6 +1,6 @@
 # AWT. — Portfolio
 
-Personal portfolio for Abdoulaye Wade Touré. Next.js, TypeScript and CSS, exported as a static website for GitHub Pages.
+Personal portfolio for Abdoulaye Wade TOURE. Next.js, TypeScript and CSS, exported as a static website for GitHub Pages.
 
 ## Local development
 

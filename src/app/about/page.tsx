@@ -10,7 +10,7 @@ export default function AboutPage() {
       <div>
       <div className="eyebrow"><T text={"A little about me"} /></div>
       <h2><T text={"Building reliable solutions with data."} /></h2>
-      <p><T text={"I'm Abdoulaye Wade Touré, a Data Science master's student and GNSS algorithms apprentice. My background in applied mathematics and statistics shapes how I approach data engineering, software development and intelligent applications."} /></p></div>
+      <p><T text={"I'm Abdoulaye Wade TOURE, a Data Science master's student and GNSS algorithms apprentice. My background in applied mathematics and statistics shapes how I approach data engineering, software development and intelligent applications."} /></p></div>
       <div className="focus">
       <div className="eyebrow"><T text={"My focus"} /></div><strong><T text={"Data Engineering"} /></strong><span><T text={"Data pipelines · Cloud · Software architecture"} /></span></div></section>
       <div className="layout">
