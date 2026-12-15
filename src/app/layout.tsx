@@ -1,3 +1,4 @@
+import { LanguageProvider } from "@/components/Language";
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import "./globals.css";
@@ -16,8 +17,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en">
       <body suppressHydrationWarning>
         <script dangerouslySetInnerHTML={{__html: "try { if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark'); } catch {}"}} />
-        <Header />
-        {children}
+        <LanguageProvider>
+          <Header />
+          {children}
+        </LanguageProvider>
       </body>
     </html>
   );
